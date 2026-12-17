@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Onboarding / language -->
+    <string name="onboarding_title">Selamat datang di Workspace Scanner</string>
+    <string name="onboarding_subtitle">Pilih bahasa Anda. Anda dapat mengubahnya kapan saja di Pengaturan.</string>
+    <string name="continue_label">Lanjutkan</string>
+
+    <!-- Home -->
+    <string name="search_hint">Cari folder dan file</string>
+    <string name="action_scan">Pindai ke PDF</string>
+    <string name="action_convert">Gambar ke Office</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_new_folder">Folder baru</string>
+    <string name="empty_workspace">Belum ada apa-apa. Pindai dokumen atau konversi gambar untuk memulai.</string>
+    <string name="no_results">Tidak ada file atau folder yang cocok</string>
+    <plurals name="files_count">
+        <item quantity="other">%1$d file</item>
+    </plurals>
+    <plurals name="pages_count">
+        <item quantity="other">%1$d halaman</item>
+    </plurals>
+
+    <!-- Common actions -->
+    <string name="rename">Ubah nama</string>
+    <string name="rename_folder">Ubah nama folder</string>
+    <string name="delete">Hapus</string>
+    <string name="share">Bagikan</string>
+    <string name="move">Pindahkan ke folder</string>
+    <string name="open">Buka</string>
+    <string name="save_downloads">Simpan ke Unduhan</string>
+    <string name="saved_downloads_done">Disimpan di Unduhan/WorkspaceScanner</string>
+    <string name="cancel">Batal</string>
+    <string name="ok">OK</string>
+    <string name="save">Simpan</string>
+    <string name="create">Buat</string>
+    <string name="back">Kembali</string>
+    <string name="more_options">Opsi lainnya</string>
+    <string name="close">Tutup</string>
+    <string name="name_label">Nama</string>
+    <string name="delete_file_confirm">Hapus \"%1$s\"? Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="delete_folder_confirm">Hapus folder \"%1$s\" beserta semua file di dalamnya?</string>
+    <string name="folder_exists">Folder dengan nama ini sudah ada</string>
+    <string name="move_title">Pindahkan ke…</string>
+    <string name="share_via">Bagikan melalui</string>
+    <string name="open_with">Buka dengan</string>
+    <string name="no_app">Tidak ada aplikasi untuk membuka file ini</string>
+
+    <!-- Capture -->
+    <string name="camera_permission_needed">Izin kamera diperlukan untuk memindai dokumen.</string>
+    <string name="grant_permission">Berikan izin</string>
+    <string name="capture">Ambil foto</string>
+    <string name="import_gallery">Impor gambar</string>
+    <string name="done">Selesai</string>
+    <string name="flash">Lampu kilat</string>
+
+    <!-- Edit -->
+    <string name="edit_title">Edit halaman %1$d dari %2$d</string>
+    <string name="crop">Potong</string>
+    <string name="auto_detect">Deteksi otomatis</string>
+    <string name="apply">Terapkan</string>
+    <string name="rotate_left">Putar ke kiri</string>
+    <string name="rotate_right">Putar ke kanan</string>
+    <string name="delete_page">Hapus halaman</string>
+    <string name="add_page">Tambah halaman</string>
+    <string name="filter_original">Asli</string>
+    <string name="filter_magic">Warna Ajaib</string>
+    <string name="filter_gray">Skala abu-abu</string>
+    <string name="filter_bw">Hitam-Putih</string>
+    <string name="export_pdf">Ekspor PDF</string>
+    <string name="next_ocr">Berikutnya: kenali teks</string>
+    <string name="discard_title">Buang halaman ini?</string>
+    <string name="discard_message">Halaman yang belum diekspor akan hilang.</string>
+    <string name="discard">Buang</string>
+    <string name="keep_editing">Lanjut mengedit</string>
+
+    <!-- Save dialog / export -->
+    <string name="export_title">Simpan dokumen</string>
+    <string name="folder_label">Folder</string>
+    <string name="new_folder_option">Folder baru</string>
+    <string name="folder_name_label">Nama folder</string>
+    <string name="file_name_label">Nama file</string>
+    <string name="searchable_pdf">Lapisan teks yang dapat dicari (OCR)</string>
+    <string name="processing">Memproses…</string>
+    <string name="recognizing_page">Mengenali teks, halaman %1$d dari %2$d…</string>
+    <string name="saved_to">Disimpan di %1$s</string>
+    <string name="export_failed">Gagal: %1$s</string>
+
+    <!-- Convert -->
+    <string name="convert_title">Pratinjau dan edit</string>
+    <string name="format_label">Format keluaran</string>
+    <string name="detect_tables">Deteksi tabel</string>
+    <string name="page_label">Halaman %1$d</string>
+    <string name="table_label">Tabel</string>
+    <string name="no_text_found">Tidak ada teks yang dikenali pada halaman ini.</string>
+    <string name="sheet_page">Halaman</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_desc">Perubahan langsung berlaku</string>
+    <string name="settings_pdf">Ukuran halaman PDF</string>
+    <string name="pdf_a4">A4</string>
+    <string name="pdf_fit">Sesuaikan dengan gambar</string>
+    <string name="settings_quality">Kualitas gambar</string>
+    <string name="quality_low">File kecil</string>
+    <string name="quality_med">Seimbang</string>
+    <string name="quality_high">Tinggi</string>
+    <string name="settings_about">Tentang</string>
+    <string name="about_text">Workspace Scanner menghasilkan file bersih: tanpa watermark, tanpa iklan, tanpa akun. Semua diproses di perangkat Anda.</string>
+
+    <!-- Default file name prefixes (localized) -->
+    <string name="prefix_scan">Pindai</string>
+    <string name="prefix_convert">Konversi</string>
+</resources>

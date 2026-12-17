@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose draws the real UI; this theme only styles the window before/behind it.
+         It must descend from AppCompat/Material so AppCompatActivity can switch languages. -->
+    <style name="Theme.WorkspaceScanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/ws_window_background</item>
+    </style>
+</resources>
